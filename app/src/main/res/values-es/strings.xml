@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_activity_about">Acerca de</string>
+    <string name="icon_made_by">Icono de Freepik en https://www.flaticon.com/authors/freepik</string>
+    <string name="add_bubble">Añadir burbuja</string>
+    <string name="remove_bubble">Quitar burbuja</string>
+    <string name="request_permission">Permitir que se muestre sobre otras apps</string>
+    <string name="overlay_permission_rationale">Permite que Volume Bubble se muestre sobre otras apps para usar el control flotante.</string>
+    <string name="bubble_add_failed">No se pudo mostrar la burbuja. Revisa el permiso para mostrarla sobre otras apps y vuelve a intentarlo.</string>
+    <string name="settings_unavailable">No se pudieron abrir los ajustes del sistema en este dispositivo.</string>
+    <string name="volume_bubble">Burbuja de volumen</string>
+    <string name="volume_bubble_trash_icon">Suelta aquí para quitar la burbuja</string>
+    <string name="bubble_service_running">La burbuja de volumen está activa</string>
+    <string name="bubble_notification_channel">Control de volumen flotante</string>
+    <string name="play_game">Jugar</string>
+    <string name="title_activity_game">Juego de burbujas</string>
+    <string name="bubble_size_value">Tamaño de la burbuja · %1$d dp</string>
+    <string name="bubble_opacity_value">Opacidad de la burbuja · %1$d%%</string>
+    <string name="lock_position">Bloquear la posición de la burbuja</string>
+    <string name="bubble_color">Color de la burbuja</string>
+    <string name="color_original">Original</string>
+    <string name="color_blue">Azul</string>
+    <string name="color_green">Verde</string>
+    <string name="color_orange">Naranja</string>
+    <string name="color_purple">Morado</string>
+    <string name="keep_bubble_alive">Mantener activa la burbuja</string>
+    <string name="battery_settings">Abrir ajustes de batería</string>
+    <string name="battery_tip">Si la burbuja desaparece, permite la actividad en segundo plano en los ajustes de batería. Algunos teléfonos tienen controles adicionales:\n• Xiaomi/MIUI: Inicio automático y Sin restricciones\n• Huawei: Inicio de aplicaciones → Gestionar manualmente\n• Oppo/Realme/OnePlus: Permitir inicio automático y actividad en segundo plano\n• Samsung: Quita la app de Aplicaciones en suspensión o pon Batería en Sin restricciones</string>
+    <string name="show_volume_level">Mostrar el volumen en la burbuja</string>
+    <string name="double_tap_hint">Toca la burbuja para abrir el panel de volumen. Tócala dos veces para silenciar o reactivar el sonido multimedia.</string>
+    <string name="volume_level">%1$d %%</string>
+</resources>

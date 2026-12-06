@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_activity_about">ऐप की जानकारी</string>
+    <string name="icon_made_by">आइकन Freepik से: https://www.flaticon.com/authors/freepik</string>
+    <string name="add_bubble">बबल जोड़ें</string>
+    <string name="remove_bubble">बबल हटाएँ</string>
+    <string name="request_permission">दूसरे ऐप्लिकेशन के ऊपर दिखाने की अनुमति दें</string>
+    <string name="overlay_permission_rationale">फ़्लोटिंग कंट्रोल का इस्तेमाल करने के लिए Volume Bubble को दूसरे ऐप्लिकेशन के ऊपर दिखने की अनुमति दें।</string>
+    <string name="bubble_add_failed">बबल नहीं दिख सका। दूसरे ऐप्लिकेशन के ऊपर दिखाने की अनुमति जाँचें और फिर कोशिश करें।</string>
+    <string name="settings_unavailable">इस डिवाइस पर सिस्टम सेटिंग नहीं खुल सकीं।</string>
+    <string name="volume_bubble">वॉल्यूम बबल</string>
+    <string name="volume_bubble_trash_icon">बबल हटाने के लिए यहाँ छोड़ें</string>
+    <string name="bubble_service_running">वॉल्यूम बबल चालू है</string>
+    <string name="bubble_notification_channel">फ़्लोटिंग वॉल्यूम कंट्रोल</string>
+    <string name="play_game">खेलें</string>
+    <string name="title_activity_game">बबल गेम</string>
+    <string name="bubble_size_value">बबल का आकार · %1$d dp</string>
+    <string name="bubble_opacity_value">बबल की अपारदर्शिता · %1$d%%</string>
+    <string name="lock_position">बबल की जगह लॉक करें</string>
+    <string name="bubble_color">बबल का रंग</string>
+    <string name="color_original">मूल</string>
+    <string name="color_blue">नीला</string>
+    <string name="color_green">हरा</string>
+    <string name="color_orange">नारंगी</string>
+    <string name="color_purple">बैंगनी</string>
+    <string name="keep_bubble_alive">बबल को चालू रखें</string>
+    <string name="battery_settings">बैटरी की सेटिंग खोलें</string>
+    <string name="battery_tip">अगर बबल गायब हो जाए, तो बैटरी की सेटिंग में बैकग्राउंड गतिविधि की अनुमति दें। कुछ फ़ोन में ये अतिरिक्त सेटिंग होती हैं:\n• Xiaomi/MIUI: ऑटोस्टार्ट और कोई पाबंदी नहीं\n• Huawei: ऐप लॉन्च → मैन्युअल रूप से मैनेज करें\n• Oppo/Realme/OnePlus: ऑटो-लॉन्च और बैकग्राउंड गतिविधि की अनुमति दें\n• Samsung: ऐप को स्लीप करने वाले ऐप्लिकेशन से हटाएँ या बैटरी में अप्रतिबंधित चुनें</string>
+    <string name="show_volume_level">बबल पर वॉल्यूम स्तर दिखाएं</string>
+    <string name="double_tap_hint">वॉल्यूम पैनल के लिए बबल पर टैप करें। मीडिया को म्यूट या अनम्यूट करने के लिए दो बार टैप करें।</string>
+    <string name="volume_level">%1$d%%</string>
+</resources>

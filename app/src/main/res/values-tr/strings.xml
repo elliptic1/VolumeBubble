@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_activity_about">Hakkında</string>
+    <string name="icon_made_by">Simge Freepik tarafından hazırlanmıştır: https://www.flaticon.com/authors/freepik</string>
+    <string name="add_bubble">Baloncuk ekle</string>
+    <string name="remove_bubble">Baloncuğu kaldır</string>
+    <string name="request_permission">Diğer uygulamaların üzerinde gösterime izin ver</string>
+    <string name="overlay_permission_rationale">Yüzen denetimi kullanmak için Volume Bubble’ın diğer uygulamaların üzerinde gösterilmesine izin verin.</string>
+    <string name="bubble_add_failed">Baloncuk gösterilemedi. Diğer uygulamaların üzerinde gösterim iznini kontrol edip tekrar deneyin.</string>
+    <string name="settings_unavailable">Bu cihazda sistem ayarları açılamadı.</string>
+    <string name="volume_bubble">Ses baloncuğu</string>
+    <string name="volume_bubble_trash_icon">Baloncuğu kaldırmak için buraya bırakın</string>
+    <string name="bubble_service_running">Ses baloncuğu etkin</string>
+    <string name="bubble_notification_channel">Yüzen ses denetimi</string>
+    <string name="play_game">Oyna</string>
+    <string name="title_activity_game">Baloncuk oyunu</string>
+    <string name="bubble_size_value">Baloncuk boyutu · %1$d dp</string>
+    <string name="bubble_opacity_value">Baloncuk opaklığı · %1$d%%</string>
+    <string name="lock_position">Baloncuk konumunu kilitle</string>
+    <string name="bubble_color">Baloncuk rengi</string>
+    <string name="color_original">Orijinal</string>
+    <string name="color_blue">Mavi</string>
+    <string name="color_green">Yeşil</string>
+    <string name="color_orange">Turuncu</string>
+    <string name="color_purple">Mor</string>
+    <string name="keep_bubble_alive">Baloncuğu etkin tut</string>
+    <string name="battery_settings">Pil ayarlarını aç</string>
+    <string name="battery_tip">Baloncuk kaybolursa pil ayarlarından arka plan etkinliğine izin verin. Bazı telefonlarda ek ayarlar vardır:\n• Xiaomi/MIUI: Otomatik başlatma ve Kısıtlama yok\n• Huawei: Uygulama başlatma → Manuel yönet\n• Oppo/Realme/OnePlus: Otomatik başlatmaya ve arka plan etkinliğine izin verin\n• Samsung: Uygulamayı Uyku modundaki uygulamalar listesinden çıkarın veya Pil ayarını Sınırsız olarak değiştirin</string>
+    <string name="show_volume_level">Ses seviyesini baloncukta göster</string>
+    <string name="double_tap_hint">Ses panelini açmak için baloncuğa dokunun. Medya sesini kapatmak veya açmak için iki kez dokunun.</string>
+    <string name="volume_level">%%%1$d</string>
+</resources>

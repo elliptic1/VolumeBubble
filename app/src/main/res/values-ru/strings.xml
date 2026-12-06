@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_activity_about">О приложении</string>
+    <string name="icon_made_by">Значок от Freepik: https://www.flaticon.com/authors/freepik</string>
+    <string name="add_bubble">Добавить пузырёк</string>
+    <string name="remove_bubble">Убрать пузырёк</string>
+    <string name="request_permission">Разрешить отображение поверх других приложений</string>
+    <string name="overlay_permission_rationale">Разрешите Volume Bubble отображаться поверх других приложений, чтобы использовать плавающую кнопку.</string>
+    <string name="bubble_add_failed">Не удалось показать пузырёк. Проверьте разрешение на отображение поверх других приложений и повторите попытку.</string>
+    <string name="settings_unavailable">Не удалось открыть системные настройки на этом устройстве.</string>
+    <string name="volume_bubble">Пузырёк громкости</string>
+    <string name="volume_bubble_trash_icon">Отпустите здесь, чтобы убрать пузырёк</string>
+    <string name="bubble_service_running">Пузырёк громкости активен</string>
+    <string name="bubble_notification_channel">Плавающий регулятор громкости</string>
+    <string name="play_game">Играть</string>
+    <string name="title_activity_game">Игра с пузырьками</string>
+    <string name="bubble_size_value">Размер пузырька · %1$d dp</string>
+    <string name="bubble_opacity_value">Непрозрачность пузырька · %1$d%%</string>
+    <string name="lock_position">Закрепить положение пузырька</string>
+    <string name="bubble_color">Цвет пузырька</string>
+    <string name="color_original">Исходный</string>
+    <string name="color_blue">Синий</string>
+    <string name="color_green">Зелёный</string>
+    <string name="color_orange">Оранжевый</string>
+    <string name="color_purple">Фиолетовый</string>
+    <string name="keep_bubble_alive">Оставлять пузырёк активным</string>
+    <string name="battery_settings">Открыть настройки батареи</string>
+    <string name="battery_tip">Если пузырёк исчезает, разрешите фоновую активность в настройках батареи. На некоторых телефонах есть дополнительные настройки:\n• Xiaomi/MIUI: Автозапуск и Нет ограничений\n• Huawei: Запуск приложений → Управление вручную\n• Oppo/Realme/OnePlus: Разрешите автозапуск и фоновую активность\n• Samsung: Уберите приложение из списка спящих или выберите режим Без ограничений в настройках батареи</string>
+    <string name="show_volume_level">Показывать громкость на пузыре</string>
+    <string name="double_tap_hint">Нажмите на пузырь, чтобы открыть панель громкости. Нажмите дважды, чтобы выключить или включить звук медиа.</string>
+    <string name="volume_level">%1$d %%</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_activity_about">Über die App</string>
+    <string name="icon_made_by">Symbol von Freepik auf https://www.flaticon.com/authors/freepik</string>
+    <string name="add_bubble">Blase hinzufügen</string>
+    <string name="remove_bubble">Blase entfernen</string>
+    <string name="request_permission">Anzeige über anderen Apps erlauben</string>
+    <string name="overlay_permission_rationale">Erlaube Volume Bubble, über anderen Apps angezeigt zu werden, um den schwebenden Regler zu nutzen.</string>
+    <string name="bubble_add_failed">Die Blase konnte nicht angezeigt werden. Prüfe die Berechtigung zur Anzeige über anderen Apps und versuche es erneut.</string>
+    <string name="settings_unavailable">Die Systemeinstellungen konnten auf diesem Gerät nicht geöffnet werden.</string>
+    <string name="volume_bubble">Lautstärkeblase</string>
+    <string name="volume_bubble_trash_icon">Zum Entfernen der Blase hier loslassen</string>
+    <string name="bubble_service_running">Die Lautstärkeblase ist aktiv</string>
+    <string name="bubble_notification_channel">Schwebender Lautstärkeregler</string>
+    <string name="play_game">Spielen</string>
+    <string name="title_activity_game">Blasenspiel</string>
+    <string name="bubble_size_value">Blasengröße · %1$d dp</string>
+    <string name="bubble_opacity_value">Deckkraft der Blase · %1$d%%</string>
+    <string name="lock_position">Position der Blase sperren</string>
+    <string name="bubble_color">Farbe der Blase</string>
+    <string name="color_original">Original</string>
+    <string name="color_blue">Blau</string>
+    <string name="color_green">Grün</string>
+    <string name="color_orange">Orange</string>
+    <string name="color_purple">Violett</string>
+    <string name="keep_bubble_alive">Blase aktiv halten</string>
+    <string name="battery_settings">Akkueinstellungen öffnen</string>
+    <string name="battery_tip">Wenn die Blase verschwindet, erlaube in den Akkueinstellungen die Hintergrundaktivität. Manche Geräte haben zusätzliche Optionen:\n• Xiaomi/MIUI: Autostart und Keine Beschränkungen\n• Huawei: App-Start → Manuell verwalten\n• Oppo/Realme/OnePlus: Autostart und Hintergrundaktivität erlauben\n• Samsung: App aus Apps im Standby entfernen oder Akku auf Uneingeschränkt setzen</string>
+    <string name="show_volume_level">Lautstärke auf der Blase anzeigen</string>
+    <string name="double_tap_hint">Tippe auf die Blase für den Lautstärkeregler. Doppeltippen schaltet Medien stumm oder wieder laut.</string>
+    <string name="volume_level">%1$d %%</string>
+</resources>

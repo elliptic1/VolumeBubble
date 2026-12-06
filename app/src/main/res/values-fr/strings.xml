@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_activity_about">À propos</string>
+    <string name="icon_made_by">Icône de Freepik sur https://www.flaticon.com/authors/freepik</string>
+    <string name="add_bubble">Ajouter la bulle</string>
+    <string name="remove_bubble">Retirer la bulle</string>
+    <string name="request_permission">Autoriser l’affichage par-dessus les autres applis</string>
+    <string name="overlay_permission_rationale">Autorisez Volume Bubble à s’afficher par-dessus les autres applis pour utiliser la commande flottante.</string>
+    <string name="bubble_add_failed">Impossible d’afficher la bulle. Vérifiez l’autorisation d’affichage par-dessus les autres applis, puis réessayez.</string>
+    <string name="settings_unavailable">Impossible d’ouvrir les paramètres système sur cet appareil.</string>
+    <string name="volume_bubble">Bulle de volume</string>
+    <string name="volume_bubble_trash_icon">Relâchez ici pour retirer la bulle</string>
+    <string name="bubble_service_running">La bulle de volume est active</string>
+    <string name="bubble_notification_channel">Commande de volume flottante</string>
+    <string name="play_game">Jouer</string>
+    <string name="title_activity_game">Jeu de bulles</string>
+    <string name="bubble_size_value">Taille de la bulle · %1$d dp</string>
+    <string name="bubble_opacity_value">Opacité de la bulle · %1$d%%</string>
+    <string name="lock_position">Verrouiller la position de la bulle</string>
+    <string name="bubble_color">Couleur de la bulle</string>
+    <string name="color_original">Originale</string>
+    <string name="color_blue">Bleu</string>
+    <string name="color_green">Vert</string>
+    <string name="color_orange">Orange</string>
+    <string name="color_purple">Violet</string>
+    <string name="keep_bubble_alive">Garder la bulle active</string>
+    <string name="battery_settings">Ouvrir les paramètres de batterie</string>
+    <string name="battery_tip">Si la bulle disparaît, autorisez l’activité en arrière-plan dans les paramètres de batterie. Certains téléphones ont des réglages supplémentaires :\n• Xiaomi/MIUI : Démarrage automatique et Aucune restriction\n• Huawei : Lancement des applications → Gérer manuellement\n• Oppo/Realme/OnePlus : Autoriser le lancement automatique et l’activité en arrière-plan\n• Samsung : Retirez l’appli des applications en veille ou réglez la batterie sur Sans restriction</string>
+    <string name="show_volume_level">Afficher le volume sur la bulle</string>
+    <string name="double_tap_hint">Touchez la bulle pour ouvrir le panneau du volume. Touchez deux fois pour couper ou rétablir le son des médias.</string>
+    <string name="volume_level">%1$d %%</string>
+</resources>

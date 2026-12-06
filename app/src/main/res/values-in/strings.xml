@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_activity_about">Tentang</string>
+    <string name="icon_made_by">Ikon oleh Freepik di https://www.flaticon.com/authors/freepik</string>
+    <string name="add_bubble">Tambahkan gelembung</string>
+    <string name="remove_bubble">Hapus gelembung</string>
+    <string name="request_permission">Izinkan tampil di atas aplikasi lain</string>
+    <string name="overlay_permission_rationale">Izinkan Volume Bubble tampil di atas aplikasi lain untuk menggunakan kontrol melayang.</string>
+    <string name="bubble_add_failed">Gelembung tidak dapat ditampilkan. Periksa izin tampil di atas aplikasi lain, lalu coba lagi.</string>
+    <string name="settings_unavailable">Setelan sistem tidak dapat dibuka di perangkat ini.</string>
+    <string name="volume_bubble">Gelembung volume</string>
+    <string name="volume_bubble_trash_icon">Lepaskan di sini untuk menghapus gelembung</string>
+    <string name="bubble_service_running">Gelembung volume aktif</string>
+    <string name="bubble_notification_channel">Kontrol volume melayang</string>
+    <string name="play_game">Mainkan</string>
+    <string name="title_activity_game">Gim gelembung</string>
+    <string name="bubble_size_value">Ukuran gelembung · %1$d dp</string>
+    <string name="bubble_opacity_value">Opasitas gelembung · %1$d%%</string>
+    <string name="lock_position">Kunci posisi gelembung</string>
+    <string name="bubble_color">Warna gelembung</string>
+    <string name="color_original">Asli</string>
+    <string name="color_blue">Biru</string>
+    <string name="color_green">Hijau</string>
+    <string name="color_orange">Jingga</string>
+    <string name="color_purple">Ungu</string>
+    <string name="keep_bubble_alive">Jaga agar gelembung tetap aktif</string>
+    <string name="battery_settings">Buka setelan baterai</string>
+    <string name="battery_tip">Jika gelembung hilang, izinkan aktivitas latar belakang di setelan baterai. Beberapa ponsel memiliki setelan tambahan:\n• Xiaomi/MIUI: Mulai otomatis dan Tanpa batasan\n• Huawei: Peluncuran aplikasi → Kelola secara manual\n• Oppo/Realme/OnePlus: Izinkan peluncuran otomatis dan aktivitas latar belakang\n• Samsung: Keluarkan aplikasi dari daftar Aplikasi tidur atau atur baterai ke Tidak dibatasi</string>
+    <string name="show_volume_level">Tampilkan level volume di gelembung</string>
+    <string name="double_tap_hint">Ketuk gelembung untuk membuka panel volume. Ketuk dua kali untuk membisukan atau menyalakan suara media.</string>
+    <string name="volume_level">%1$d%%</string>
+</resources>

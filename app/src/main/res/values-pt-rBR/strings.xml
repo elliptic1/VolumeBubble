@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_activity_about">Sobre</string>
+    <string name="icon_made_by">Ícone de Freepik em https://www.flaticon.com/authors/freepik</string>
+    <string name="add_bubble">Adicionar bolha</string>
+    <string name="remove_bubble">Remover bolha</string>
+    <string name="request_permission">Permitir exibição sobre outros apps</string>
+    <string name="overlay_permission_rationale">Permita que o Volume Bubble apareça sobre outros apps para usar o controle flutuante.</string>
+    <string name="bubble_add_failed">Não foi possível mostrar a bolha. Confira a permissão de exibição sobre outros apps e tente novamente.</string>
+    <string name="settings_unavailable">Não foi possível abrir as configurações do sistema neste dispositivo.</string>
+    <string name="volume_bubble">Bolha de volume</string>
+    <string name="volume_bubble_trash_icon">Solte aqui para remover a bolha</string>
+    <string name="bubble_service_running">A bolha de volume está ativa</string>
+    <string name="bubble_notification_channel">Controle de volume flutuante</string>
+    <string name="play_game">Jogar</string>
+    <string name="title_activity_game">Jogo das bolhas</string>
+    <string name="bubble_size_value">Tamanho da bolha · %1$d dp</string>
+    <string name="bubble_opacity_value">Opacidade da bolha · %1$d%%</string>
+    <string name="lock_position">Bloquear a posição da bolha</string>
+    <string name="bubble_color">Cor da bolha</string>
+    <string name="color_original">Original</string>
+    <string name="color_blue">Azul</string>
+    <string name="color_green">Verde</string>
+    <string name="color_orange">Laranja</string>
+    <string name="color_purple">Roxo</string>
+    <string name="keep_bubble_alive">Manter a bolha ativa</string>
+    <string name="battery_settings">Abrir configurações de bateria</string>
+    <string name="battery_tip">Se a bolha desaparecer, permita a atividade em segundo plano nas configurações de bateria. Alguns celulares têm opções extras:\n• Xiaomi/MIUI: Inicialização automática e Sem restrições\n• Huawei: Inicialização de apps → Gerenciar manualmente\n• Oppo/Realme/OnePlus: Permitir inicialização automática e atividade em segundo plano\n• Samsung: Remova o app da lista de apps suspensos ou defina a Bateria como Sem restrições</string>
+    <string name="show_volume_level">Mostrar o volume na bolha</string>
+    <string name="double_tap_hint">Toque na bolha para abrir o painel de volume. Toque duas vezes para silenciar ou reativar a mídia.</string>
+    <string name="volume_level">%1$d%%</string>
+</resources>
