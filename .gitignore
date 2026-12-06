@@ -50,9 +50,6 @@ Thumbs.db
  
 # gradle directory
 .gradle
-gradlew
-gradlew.bat
-gradle/
 build/
 captures/
  
@@ -86,3 +83,15 @@ proguard
 .nrwork
 
 keystore
+
+# Gradle wrapper is committed
+!gradlew
+!gradlew.bat
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Signing secrets (never commit)
+keystore.properties
+*.jks
+*.keystore
+*.p12
