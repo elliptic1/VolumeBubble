@@ -1,15 +1,11 @@
 apply plugin: 'com.android.library'
-apply plugin: 'kotlin-android'
-
-Properties properties = new Properties()
-properties.load(project.rootProject.file('local.properties').newDataInputStream())
 
 android {
-    compileSdk 34
+    namespace 'com.txusballesteros.bubbles'
+    compileSdk 36
 
     defaultConfig {
-        minSdkVersion 14
-        targetSdkVersion 34
+        minSdkVersion 21
     }
     buildTypes {
         release {
@@ -17,14 +13,12 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
     }
-    namespace 'com.txusballesteros.bubbles'
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
 }
 
 dependencies {
-    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version"
-    implementation 'androidx.core:core:1.12.0'
-}
-
-repositories {
-    mavenCentral()
+    implementation 'androidx.core:core:1.17.0'
 }
