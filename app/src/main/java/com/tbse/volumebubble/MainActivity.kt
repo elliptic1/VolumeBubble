@@ -25,9 +25,11 @@
 package com.tbse.volumebubble
 
 import android.annotation.SuppressLint
+import android.Manifest
 import android.annotation.TargetApi
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.media.AudioManager
 import android.net.Uri
 import android.os.Build
@@ -36,7 +38,9 @@ import android.provider.Settings
 import android.view.LayoutInflater
 import android.view.View
 import androidx.appcompat.app.AlertDialog
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.content.ContextCompat
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.firebase.FirebaseApp
 import com.tbse.volumebubble.R.layout.*
@@ -53,6 +57,12 @@ class MainActivity : AppCompatActivity() {
     private lateinit var activityMainBinding: ActivityMainBinding
     private lateinit var bubbleLayoutBinding: BubbleLayoutBinding
 
+    // Android 13+: ask for the notification permission so the foreground service
+    // notification is visible. The bubble works even if the user declines.
+    private val notificationPermissionLauncher =
+        registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
+    private var askedForNotificationPermission = false
+
     companion object {
         private const val REQUEST_OVERLAY_PERMISSION = 101
     }
@@ -64,7 +74,7 @@ class MainActivity : AppCompatActivity() {
 
         FirebaseApp.initializeApp(this)
 
-        setContentView(activity_main)
+        setContentView(activityMainBinding.root)
 
     }
 
@@ -88,7 +98,19 @@ class MainActivity : AppCompatActivity() {
         activityMainBinding.add.visibility = View.VISIBLE
         activityMainBinding.add.setOnClickListener { addNewBubble() }
         activityMainBinding.about.setOnClickListener { showAboutDialog() }
+        requestNotificationPermissionIfNeeded()
         initializeBubblesManager()
+    }
+
+    private fun requestNotificationPermissionIfNeeded() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+            !askedForNotificationPermission &&
+            ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS)
+            != PackageManager.PERMISSION_GRANTED
+        ) {
+            askedForNotificationPermission = true
+            notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+        }
     }
 
     @TargetApi(Build.VERSION_CODES.M)
