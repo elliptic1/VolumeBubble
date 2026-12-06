@@ -1,43 +1,43 @@
-<?xml version="1.0" encoding="utf-8"?><!--
- * Copyright Txus Ballesteros 2015 (@txusballesteros)
- *
- * This file is part of some open source application.
- *
- * Licensed to the Apache Software Foundation (ASF) under one
- * or more contributor license agreements.  See the NOTICE file
- * distributed with this work for additional information
- * regarding copyright ownership.  The ASF licenses this file
- * to you under the Apache License, Version 2.0 (the
- * "License"); you may not use this file except in compliance
- * with the License.  You may obtain a copy of the License at
- *
- *   http://www.apache.org/licenses/LICENSE-2.0
- *
- * Unless required by applicable law or agreed to in writing,
- * software distributed under the License is distributed on an
- * "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
- * KIND, either express or implied.  See the License for the
- * specific language governing permissions and limitations
- * under the License.
- *
- * Contact: Txus Ballesteros <txus.ballesteros@gmail.com>
--->
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Vol Bubble</string>
+    <string name="app_name" translatable="false">Volume Bubble</string>
+    <string name="todd_b_smith_enterprises_llc_http_toddbsmith_com" translatable="false">Todd B Smith Enterprises LLC http://toddbsmith.com</string>
     <string name="title_activity_about">About</string>
-    <string name="about_app">About App</string>
-    <string name="addbubble">Add Bubble</string>
-    <string name="icon_made_by">Icon made by Freepik at https://www.flaticon.com/authors/freepik</string>
-    <string name="todd_b_smith_enterprises_llc_http_toddbsmith_com">Todd B Smith Enterprises LLC http://toddbsmith.com</string>
-    <string name="vol_bubble">Vol Bubble</string>
-    <string name="this_app_requires_permission_to_draw_over_other_apps">This app requires permission to draw over other apps.</string>
-    <string name="request_permission">Request Permission</string>
-    <string name="add_bubble">Add Bubble</string>
-    <string name="overlay_permission_title">Permission Required</string>
-    <string name="overlay_permission_rationale">This app requires permission to draw over other apps in order to display the bubble.</string>
-    <string name="volume_bubble">volume bubble</string>
-    <string name="volume_bubble_trash_icon">Volume bubble trash icon</string>
-    <string name="bubble_service_running">Volume bubble service running</string>
-    <string name="play_game">Play a Game</string>
+    <string name="icon_made_by">Icon by Freepik at https://www.flaticon.com/authors/freepik</string>
+    <string name="add_bubble">Add bubble</string>
+    <string name="remove_bubble">Remove bubble</string>
+    <string name="request_permission">Allow display over other apps</string>
+    <string name="overlay_permission_rationale">Allow Volume Bubble to display over other apps to use the floating control.</string>
+    <string name="bubble_add_failed">Couldn’t show the bubble. Check the display-over-other-apps permission and try again.</string>
+    <string name="settings_unavailable">Couldn’t open system settings on this device.</string>
+    <string name="volume_bubble">Volume bubble</string>
+    <string name="volume_bubble_trash_icon">Drop here to remove the bubble</string>
+    <string name="bubble_service_running">Volume bubble is active</string>
+    <string name="bubble_notification_channel">Floating volume control</string>
+    <string name="play_game">Play a game</string>
     <string name="title_activity_game">Bubble Game</string>
+    <string name="bubble_size_value">Bubble size · %1$d dp</string>
+    <string name="bubble_opacity_value">Bubble opacity · %1$d%%</string>
+    <string name="lock_position">Lock bubble position</string>
+    <string name="show_volume_level">Show volume level on the bubble</string>
+    <string name="double_tap_hint">Tap the bubble for the volume panel. Double-tap to mute or unmute media.</string>
+    <string name="volume_level">%1$d%%</string>
+    <string name="volume_muted" translatable="false">🔇</string>
+    <string name="bubble_color">Bubble color</string>
+    <string name="color_original">Original</string>
+    <string name="color_blue">Blue</string>
+    <string name="color_green">Green</string>
+    <string name="color_orange">Orange</string>
+    <string name="color_purple">Purple</string>
+    <string name="keep_bubble_alive">Keep the bubble alive</string>
+    <string name="battery_settings">Open battery settings</string>
+    <string name="battery_tip">If the bubble disappears, allow background activity in battery settings. Some phones have extra controls:\n• Xiaomi/MIUI: Autostart and No restrictions\n• Huawei: App launch → Manage manually\n• Oppo/Realme/OnePlus: Allow auto-launch and background activity\n• Samsung: Remove from Sleeping apps or set Battery to Unrestricted</string>
+
+    <string-array name="bubble_colors" translatable="false">
+        <item>@string/color_original</item>
+        <item>@string/color_blue</item>
+        <item>@string/color_green</item>
+        <item>@string/color_orange</item>
+        <item>@string/color_purple</item>
+    </string-array>
 </resources>

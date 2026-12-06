@@ -26,6 +26,8 @@
 
     <style name="AppTheme" parent="Theme.Material3.DayNight.Dialog" />
 
+    <style name="AppTheme.Settings" parent="Theme.Material3.DayNight.NoActionBar" />
+
     <style name="AppTheme.NoActionBar">
         <item name="windowActionBar">false</item>
         <item name="windowNoTitle">true</item>

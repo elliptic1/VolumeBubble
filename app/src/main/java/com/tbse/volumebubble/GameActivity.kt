@@ -2,7 +2,6 @@ package com.tbse.volumebubble
 
 import android.content.Context
 import android.graphics.Color
-import android.graphics.Point
 import android.hardware.Sensor
 import android.hardware.SensorEvent
 import android.hardware.SensorEventListener
@@ -10,14 +9,10 @@ import android.hardware.SensorManager
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
-import android.view.LayoutInflater
 import android.view.MotionEvent
-import android.view.View
-import android.view.WindowManager
+import android.widget.FrameLayout
 import android.widget.ImageView
 import androidx.appcompat.app.AppCompatActivity
-import com.txusballesteros.bubbles.BubbleLayout
-import com.txusballesteros.bubbles.BubblesManager
 import kotlin.math.hypot
 import kotlin.random.Random
 
@@ -31,7 +26,8 @@ class GameActivity : AppCompatActivity(), SensorEventListener {
     }
 
     private lateinit var sensorManager: SensorManager
-    private var bubblesManager: BubblesManager? = null
+    private lateinit var container: FrameLayout
+    private var running = false
 
     private val bubbles = mutableListOf<PhysicsBubble>()
     private var gravityX = 0f
@@ -43,93 +39,77 @@ class GameActivity : AppCompatActivity(), SensorEventListener {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_game)
         sensorManager = getSystemService(Context.SENSOR_SERVICE) as SensorManager
-        initWindowSize()
-        initializeBubblesManager()
-        createBubbles()
+        container = findViewById(R.id.game_container)
+        container.addOnLayoutChangeListener { _, left, top, right, bottom, _, _, _, _ ->
+            screenWidth = right - left
+            screenHeight = bottom - top
+            if (running && bubbles.isEmpty() && screenWidth > 0 && screenHeight > 0) createBubbles()
+        }
     }
 
     override fun onResume() {
         super.onResume()
-        sensorManager.registerListener(
-            this,
-            sensorManager.getDefaultSensor(Sensor.TYPE_ACCELEROMETER),
-            SensorManager.SENSOR_DELAY_GAME
-        )
+        running = true
+        sensorManager.getDefaultSensor(Sensor.TYPE_ACCELEROMETER)?.let { sensor ->
+            sensorManager.registerListener(this, sensor, SensorManager.SENSOR_DELAY_GAME)
+        }
+        if (screenWidth > 0 && screenHeight > 0) createBubbles()
         handler.post(frameRunnable)
     }
 
     override fun onPause() {
+        running = false
         handler.removeCallbacks(frameRunnable)
         sensorManager.unregisterListener(this)
-        bubbles.forEach { bubblesManager?.removeBubble(it.view) }
+        container.removeAllViews()
         bubbles.clear()
         super.onPause()
-    }
-
-    private fun initWindowSize() {
-        val wm = getSystemService(Context.WINDOW_SERVICE) as WindowManager
-        val size = Point()
-        wm.defaultDisplay.getSize(size)
-        screenWidth = size.x
-        screenHeight = size.y
-    }
-
-    private fun initializeBubblesManager() {
-        bubblesManager = BubblesManager.Builder(applicationContext)
-            .setTrashLayout(R.layout.bubble_trash_layout)
-            .build()
-        bubblesManager?.initialize()
     }
 
     private fun createBubbles() {
         val random = Random(System.currentTimeMillis())
         repeat(20) {
-            val bubbleView = LayoutInflater.from(this).inflate(R.layout.bubble_layout, null) as BubbleLayout
-            bubbleView.setShouldStickToWall(false)
-            val image = bubbleView.findViewById<ImageView>(R.id.avatar)
-            image.setColorFilter(Color.rgb(random.nextInt(256), random.nextInt(256), random.nextInt(256)))
-            bubbleView.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED)
-            val radius = bubbleView.measuredWidth / 2f
-            val x = random.nextFloat() * (screenWidth - 2 * radius) + radius
-            val y = random.nextFloat() * (screenHeight - 2 * radius) + radius
-            bubblesManager?.addBubble(bubbleView, (x - radius).toInt(), (y - radius).toInt())
-            val bubble = PhysicsBubble(bubbleView, x, y, radius)
+            val view = layoutInflater.inflate(R.layout.bubble_layout, container, false) as ImageView
+            view.setColorFilter(Color.rgb(random.nextInt(256), random.nextInt(256), random.nextInt(256)))
+            val size = minOf(view.layoutParams.width, screenWidth, screenHeight)
+            val radius = size / 2f
+            val x = random.nextFloat() * (screenWidth - size) + radius
+            val y = random.nextFloat() * (screenHeight - size) + radius
+            container.addView(view, size, size)
+            view.x = x - radius
+            view.y = y - radius
+            val bubble = PhysicsBubble(view, x, y, radius)
             setupTouch(bubble)
             bubbles.add(bubble)
         }
     }
 
+    @android.annotation.SuppressLint("ClickableViewAccessibility")
     private fun setupTouch(bubble: PhysicsBubble) {
         bubble.view.setOnTouchListener { _, event ->
             when (event.actionMasked) {
                 MotionEvent.ACTION_DOWN -> {
                     bubble.dragging = true
-                    bubble.lastTouchX = event.rawX
-                    bubble.lastTouchY = event.rawY
-                    bubble.lastTouchTime = System.currentTimeMillis()
                     bubble.vx = 0f
                     bubble.vy = 0f
                 }
                 MotionEvent.ACTION_MOVE -> {
-                    val now = System.currentTimeMillis()
-                    val dt = (now - bubble.lastTouchTime) / 1000f
-                    if (dt > 0f) {
-                        bubble.vx = (event.rawX - bubble.lastTouchX) / dt
-                        bubble.vy = (event.rawY - bubble.lastTouchY) / dt
+                    val elapsed = (event.eventTime - bubble.lastTouchTime) / 1000f
+                    val dx = event.rawX - bubble.lastTouchX
+                    val dy = event.rawY - bubble.lastTouchY
+                    if (elapsed > 0f) {
+                        bubble.vx = dx / elapsed
+                        bubble.vy = dy / elapsed
                     }
-                    bubble.x = bubble.view.positionX + bubble.radius
-                    bubble.y = bubble.view.positionY + bubble.radius
-                    bubble.lastTouchX = event.rawX
-                    bubble.lastTouchY = event.rawY
-                    bubble.lastTouchTime = now
+                    bubble.x += dx
+                    bubble.y += dy
                 }
-                MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> {
-                    bubble.dragging = false
-                    bubble.x = bubble.view.positionX + bubble.radius
-                    bubble.y = bubble.view.positionY + bubble.radius
-                }
+                MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> bubble.dragging = false
             }
-            false
+            bubble.lastTouchX = event.rawX
+            bubble.lastTouchY = event.rawY
+            bubble.lastTouchTime = event.eventTime
+            true
         }
     }
 
@@ -185,7 +165,10 @@ class GameActivity : AppCompatActivity(), SensorEventListener {
                 }
             }
         }
-        bubbles.forEach { it.view.setPosition((it.x - it.radius).toInt(), (it.y - it.radius).toInt()) }
+        bubbles.forEach {
+            it.view.x = it.x - it.radius
+            it.view.y = it.y - it.radius
+        }
     }
 
     override fun onAccuracyChanged(sensor: Sensor?, accuracy: Int) {}
@@ -196,7 +179,7 @@ class GameActivity : AppCompatActivity(), SensorEventListener {
     }
 
     private data class PhysicsBubble(
-        val view: BubbleLayout,
+        val view: ImageView,
         var x: Float,
         var y: Float,
         val radius: Float,
